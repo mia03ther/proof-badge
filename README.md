@@ -38,6 +38,65 @@ The gap is the business model, not the demand. ProofBadge fills it: **free
 for collectors, paid by organizers** — the Luma model applied to the badge
 layer POAP validated.
 
+## Why now — the bear market case
+
+The market, as of December 5, 2026:
+
+- **BTC ~$44,000–45,000, about 65% below its all-time high of ~$126,000
+  (October 6, 2025)** — down ~48% in 2026, and November was its worst month
+  since June 2022.
+- **ETH ~$1,410, about 72% below its record of $4,946 (August 24, 2025)**
+  — down ~53% in 2026, sitting at its 52-week low.
+- **Money is leaving.** US spot Bitcoin ETFs are ~$3.77B in net outflows
+  for the year, including $715.6M on December 3 alone; spot Ether ETFs lost
+  ~$973M in November (through November 19).
+- **Sentiment is at rock bottom.** The Crypto Fear & Greed Index fell to
+  6–7 out of 100 — lower than the 12 it hit after FTX collapsed in 2022 —
+  and BTC has fallen for seven straight weeks, its second-longest weekly
+  losing streak ever.
+- **POAP died in this market.** It entered maintenance mode on March 16,
+  2026 (no new issuers) and the team announced a full wind-down on
+  August 3, 2026 — after five years and 7.5M+ badges, because it never
+  built a revenue model.
+
+Why that is the moment to build this:
+
+1. **When speculation leaves, real communities remain.** In a bull market
+   anyone can look like a believer; in a bear market the only people still
+   at hackathons, meetups and community calls are the ones who actually
+   care. Proof of real participation — who actually showed up and built —
+   is worth more when token prices stop doing the talking.
+2. **Budgets are tight, and badges are cheap.** An organizer cannot afford
+   big prizes or token incentives in a bear market. Issuing a badge costs
+   almost nothing, and it is the cheapest retention tool there is: it
+   brings the same people back to the next event.
+3. **Attendance history filters airdrop farmers.** When the next cycle's
+   rewards arrive, projects need to tell real participants from wallets
+   that only farmed. A history of showing up — verifiable on-chain — is a
+   filter that costs nothing to check.
+4. **A product that charges organizers survives a bear market; a free one
+   that lives on ecosystem grants does not.** POAP is the proof: free for
+   everyone, no revenue, wound down in the same year the market turned.
+   Luma's model — organizers pay — keeps working in any market, because
+   events keep happening.
+
+> This section is our pitch rationale — positioning, not a prediction. We
+> are not saying where prices go next. The market numbers above are a
+> snapshot from December 5, 2026; check the sources for the latest.
+
+Sources: BTC price & ATH —
+https://www.faro.io/data/btc?ref=narrativeflowintel.com ,
+https://atomicwallet.io/price/bitcoin-price ; ETH price & ATH —
+https://crypto.st/prices/ethereum/history ,
+https://blockchainreporter.net/price-prediction/ethereum-price-prediction/ ;
+sentiment & losing streak —
+https://www.coindesk.com/daybook-us/2026/11/23/bitcoin-s-losing-streak-is-second-longest-ever-and-some-observers-see-more-downside ;
+November worst month since June 2022 —
+https://www.tradingnews.com/news/bitcoin-holds-59700-at-the-60k-pivot-68500-usd-upside-target-needs-the-etf-bleed-to-stop ;
+POAP wind-down —
+https://unchainedcrypto.com/poap-winds-down-after-five-years-and-nearly-7-6-million-onchain-badges/ ,
+https://iq.wiki/wiki/poap .
+
 ## The standard flow — modelled on POAP & Galxe
 
 This demo follows the normal badge flow every major product uses. It is the

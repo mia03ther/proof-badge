@@ -72,6 +72,8 @@ button:not(.primary) { background: #fff; border: 1px solid #d4d8e2; padding: 8px
 
 .flow-note { font-size: 13px; opacity: 0.85; margin: 14px 0 0; }
 
+.bear-note { background: rgba(0, 0, 0, 0.22); border: 1px solid rgba(255, 255, 255, 0.45); border-radius: 12px; padding: 10px 14px; font-size: 14px; font-weight: 600; line-height: 1.5; max-width: 640px; margin: 16px 0 0; }
+
 .chip { display: inline-block; font-size: 12px; font-weight: 700; padding: 2px 9px; border-radius: 999px; white-space: nowrap; }
 .chip-draft { background: #f3f4f6; color: #4b5563; }
 .chip-upcoming { background: #fef3c7; color: #92400e; }

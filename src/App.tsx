@@ -115,6 +115,11 @@ export default function App() {
             Luma runs the event. ProofBadge proves you were there — a verifiable
             on-chain badge for every attendee. Free for collectors; organizers pay.
           </p>
+          <p className="bear-note">
+            🐻 Bear market, real builders only — BTC is ~65% off its October 2025
+            high and the speculators have left. The people who still show up are
+            the ones worth proving.
+          </p>
           <div className="steps">
             <span>1 · Create the drop</span>
             <span>2 · Release it</span>
